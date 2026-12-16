@@ -1,0 +1,30 @@
+{
+  "name": "LynxTextra",
+  "version": "0.3.4-SNAPSHOT",
+  "source": {
+    "http": "https://github.com/lynx-family/lynx-textra/releases/download/0.3.4/LynxTextra-0.3.4.xcframework.zip",
+    "sha256": "e571eaf25caa07d543a6084ebdda203565f58917e534f4ae721abfcbef4d82af"
+  },
+  "summary": "LynxTextra is a high-performance text layout engine.",
+  "description": "LynxTextra provides advanced text layout capabilities for mobile applications.",
+  "homepage": "https://github.com/lynx-family/lynx-textra",
+  "license": {
+    "type": "Apache-2.0",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "lynx": "lynx.authors@gmail.com"
+  },
+  "static_framework": true,
+  "platforms": {
+    "ios": "12.0"
+  },
+  "vendored_frameworks": "LynxTextra.xcframework",
+  "user_target_xcconfig": {
+    "HEADER_SEARCH_PATHS": "$(inherited) \"${PODS_XCFRAMEWORKS_BUILD_DIR}/LynxTextra/LynxTextra.framework/Headers\""
+  },
+  "frameworks": [
+    "UIKit",
+    "CoreText"
+  ]
+}
